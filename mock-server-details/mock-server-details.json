@@ -1,0 +1,254 @@
+{
+  "microserviceId" : "6a7ea698254dc050c6999c5e",
+  "mocks" : [ {
+    "id" : "29b22c88-4373-4f91-8932-8bd58924d246",
+    "microserviceId" : "6a7ea698254dc050c6999c5e",
+    "specMetadataId" : "6a7ea6c2e3a11656ce535891",
+    "apiSpecName" : "Offer-Subscription-API-V8",
+    "name" : "mock-offer-subscription-api-v8",
+    "mockServiceName" : "mock-offer-subscription-api-v8",
+    "mockServerUrl" : "https://forgesphere.probestack.io/mock-api/v1/api/mocks/mock-e2213355",
+    "responseLatencyMs" : 0,
+    "mockUrl" : "mock-e2213355",
+    "isPrivate" : true,
+    "delayMs" : 0,
+    "requestCount" : 13,
+    "createdAt" : "2026-08-14T05:25:50.398Z",
+    "updatedAt" : "2026-08-14T05:25:54.261Z",
+    "endpoints" : [ {
+      "id" : "44b2708b-6ce4-427e-8adc-d1990a73f2be",
+      "mockId" : "29b22c88-4373-4f91-8932-8bd58924d246",
+      "path" : "/notifications/send",
+      "method" : "POST",
+      "responseStatus" : 202,
+      "responseHeaders" : {
+        "Content-Type" : "application/json"
+      },
+      "responseBody" : "{}",
+      "delayMs" : 0,
+      "isActive" : true,
+      "requestBodySample" : "{\"userId\":\"string\",\"message\":\"string\",\"channel\":\"EMAIL\"}",
+      "validationMode" : "NONE",
+      "validationSchema" : null,
+      "validateMethod" : true,
+      "createdAt" : "2026-08-14T05:25:50.530Z",
+      "updatedAt" : "2026-08-14T05:25:50.530Z"
+    }, {
+      "id" : "a8e926cd-807d-490f-b040-9c1c491d5ff7",
+      "mockId" : "29b22c88-4373-4f91-8932-8bd58924d246",
+      "path" : "/offers",
+      "method" : "GET",
+      "responseStatus" : 200,
+      "responseHeaders" : {
+        "Content-Type" : "application/json"
+      },
+      "responseBody" : "[{\"id\":\"offer_101\",\"name\":\"Gold Plan\",\"description\":\"Premium access subscription\",\"price\":19.99,\"currency\":\"USD\",\"durationDays\":30}]",
+      "delayMs" : 0,
+      "isActive" : true,
+      "requestBodySample" : null,
+      "validationMode" : "NONE",
+      "validationSchema" : null,
+      "validateMethod" : true,
+      "createdAt" : "2026-08-14T05:25:50.422Z",
+      "updatedAt" : "2026-08-14T05:25:50.423Z"
+    }, {
+      "id" : "2eea2dcb-aa96-4e61-a6f1-e11fa6800bba",
+      "mockId" : "29b22c88-4373-4f91-8932-8bd58924d246",
+      "path" : "/offers/{offerId}",
+      "method" : "GET",
+      "responseStatus" : 200,
+      "responseHeaders" : {
+        "Content-Type" : "application/json"
+      },
+      "responseBody" : "{\"id\":\"offer_101\",\"name\":\"Gold Plan\",\"description\":\"Premium access subscription\",\"price\":19.99,\"currency\":\"USD\",\"durationDays\":30}",
+      "delayMs" : 0,
+      "isActive" : true,
+      "requestBodySample" : null,
+      "validationMode" : "NONE",
+      "validationSchema" : null,
+      "validateMethod" : true,
+      "createdAt" : "2026-08-14T05:25:50.450Z",
+      "updatedAt" : "2026-08-14T05:25:50.450Z"
+    }, {
+      "id" : "a787d888-07ff-493e-abe1-017d695924c9",
+      "mockId" : "29b22c88-4373-4f91-8932-8bd58924d246",
+      "path" : "/payments",
+      "method" : "POST",
+      "responseStatus" : 201,
+      "responseHeaders" : {
+        "Content-Type" : "application/json"
+      },
+      "responseBody" : "{\"paymentId\":\"pay_9001\",\"subscriptionId\":\"string\",\"amount\":0,\"currency\":\"string\",\"status\":\"SUCCESS\",\"transactionDate\":\"2024-01-01T00:00:00Z\"}",
+      "delayMs" : 0,
+      "isActive" : true,
+      "requestBodySample" : "{\"subscriptionId\":\"string\",\"amount\":0,\"currency\":\"string\"}",
+      "validationMode" : "NONE",
+      "validationSchema" : null,
+      "validateMethod" : true,
+      "createdAt" : "2026-08-14T05:25:50.516Z",
+      "updatedAt" : "2026-08-14T05:25:50.517Z"
+    }, {
+      "id" : "ec58fbfa-2f7b-466a-bcb0-3428c6911e96",
+      "mockId" : "29b22c88-4373-4f91-8932-8bd58924d246",
+      "path" : "/payments/{paymentId}",
+      "method" : "GET",
+      "responseStatus" : 200,
+      "responseHeaders" : {
+        "Content-Type" : "application/json"
+      },
+      "responseBody" : "{\"paymentId\":\"pay_9001\",\"subscriptionId\":\"string\",\"amount\":0,\"currency\":\"string\",\"status\":\"SUCCESS\",\"transactionDate\":\"2024-01-01T00:00:00Z\"}",
+      "delayMs" : 0,
+      "isActive" : true,
+      "requestBodySample" : null,
+      "validationMode" : "NONE",
+      "validationSchema" : null,
+      "validateMethod" : true,
+      "createdAt" : "2026-08-14T05:25:50.523Z",
+      "updatedAt" : "2026-08-14T05:25:50.523Z"
+    }, {
+      "id" : "2d0e3407-f321-48f5-86c2-75ce7c6f1990",
+      "mockId" : "29b22c88-4373-4f91-8932-8bd58924d246",
+      "path" : "/subscriptions",
+      "method" : "GET",
+      "responseStatus" : 200,
+      "responseHeaders" : {
+        "Content-Type" : "application/json"
+      },
+      "responseBody" : "[{\"id\":\"sub_1001\",\"userId\":\"user_2001\",\"offerId\":\"offer_101\",\"status\":\"ACTIVE\",\"startDate\":\"2024-01-01T00:00:00Z\",\"endDate\":\"2024-01-01T00:00:00Z\"}]",
+      "delayMs" : 0,
+      "isActive" : true,
+      "requestBodySample" : null,
+      "validationMode" : "NONE",
+      "validationSchema" : null,
+      "validateMethod" : true,
+      "createdAt" : "2026-08-14T05:25:50.460Z",
+      "updatedAt" : "2026-08-14T05:25:50.460Z"
+    }, {
+      "id" : "0e23bcd1-6c2d-47d4-8d76-a39ed4882375",
+      "mockId" : "29b22c88-4373-4f91-8932-8bd58924d246",
+      "path" : "/subscriptions",
+      "method" : "POST",
+      "responseStatus" : 201,
+      "responseHeaders" : {
+        "Content-Type" : "application/json"
+      },
+      "responseBody" : "{\"id\":\"sub_1001\",\"userId\":\"user_2001\",\"offerId\":\"offer_101\",\"status\":\"ACTIVE\",\"startDate\":\"2024-01-01T00:00:00Z\",\"endDate\":\"2024-01-01T00:00:00Z\"}",
+      "delayMs" : 0,
+      "isActive" : true,
+      "requestBodySample" : "{\"userId\":\"string\",\"offerId\":\"string\"}",
+      "validationMode" : "NONE",
+      "validationSchema" : null,
+      "validateMethod" : true,
+      "createdAt" : "2026-08-14T05:25:50.467Z",
+      "updatedAt" : "2026-08-14T05:25:50.467Z"
+    }, {
+      "id" : "e1200377-4050-42d1-8266-165f2f4e0b99",
+      "mockId" : "29b22c88-4373-4f91-8932-8bd58924d246",
+      "path" : "/subscriptions/{subscriptionId}",
+      "method" : "DELETE",
+      "responseStatus" : 204,
+      "responseHeaders" : {
+        "Content-Type" : "application/json"
+      },
+      "responseBody" : "{}",
+      "delayMs" : 0,
+      "isActive" : true,
+      "requestBodySample" : null,
+      "validationMode" : "NONE",
+      "validationSchema" : null,
+      "validateMethod" : true,
+      "createdAt" : "2026-08-14T05:25:50.482Z",
+      "updatedAt" : "2026-08-14T05:25:50.482Z"
+    }, {
+      "id" : "faee1c8d-eeb8-4a70-b261-3c8db329d80e",
+      "mockId" : "29b22c88-4373-4f91-8932-8bd58924d246",
+      "path" : "/subscriptions/{subscriptionId}",
+      "method" : "GET",
+      "responseStatus" : 200,
+      "responseHeaders" : {
+        "Content-Type" : "application/json"
+      },
+      "responseBody" : "{\"id\":\"sub_1001\",\"userId\":\"user_2001\",\"offerId\":\"offer_101\",\"status\":\"ACTIVE\",\"startDate\":\"2024-01-01T00:00:00Z\",\"endDate\":\"2024-01-01T00:00:00Z\"}",
+      "delayMs" : 0,
+      "isActive" : true,
+      "requestBodySample" : null,
+      "validationMode" : "NONE",
+      "validationSchema" : null,
+      "validateMethod" : true,
+      "createdAt" : "2026-08-14T05:25:50.474Z",
+      "updatedAt" : "2026-08-14T05:25:50.474Z"
+    }, {
+      "id" : "269ff91d-4146-4f2c-91eb-84dbb6c182ea",
+      "mockId" : "29b22c88-4373-4f91-8932-8bd58924d246",
+      "path" : "/subscriptions/{subscriptionId}",
+      "method" : "PATCH",
+      "responseStatus" : 200,
+      "responseHeaders" : {
+        "Content-Type" : "application/json"
+      },
+      "responseBody" : "{\"id\":\"sub_1001\",\"userId\":\"user_2001\",\"offerId\":\"offer_101\",\"status\":\"ACTIVE\",\"startDate\":\"2024-01-01T00:00:00Z\",\"endDate\":\"2024-01-01T00:00:00Z\"}",
+      "delayMs" : 0,
+      "isActive" : true,
+      "requestBodySample" : "{\"status\":\"ACTIVE\"}",
+      "validationMode" : "NONE",
+      "validationSchema" : null,
+      "validateMethod" : true,
+      "createdAt" : "2026-08-14T05:25:50.488Z",
+      "updatedAt" : "2026-08-14T05:25:50.488Z"
+    }, {
+      "id" : "fd4cd2a0-a599-456c-ba9d-e7167a71415d",
+      "mockId" : "29b22c88-4373-4f91-8932-8bd58924d246",
+      "path" : "/subscriptions/{subscriptionId}/pause",
+      "method" : "POST",
+      "responseStatus" : 200,
+      "responseHeaders" : {
+        "Content-Type" : "application/json"
+      },
+      "responseBody" : "{}",
+      "delayMs" : 0,
+      "isActive" : true,
+      "requestBodySample" : null,
+      "validationMode" : "NONE",
+      "validationSchema" : null,
+      "validateMethod" : true,
+      "createdAt" : "2026-08-14T05:25:50.503Z",
+      "updatedAt" : "2026-08-14T05:25:50.503Z"
+    }, {
+      "id" : "97abc6dc-a7b0-44dc-a953-f7d47ca7e049",
+      "mockId" : "29b22c88-4373-4f91-8932-8bd58924d246",
+      "path" : "/subscriptions/{subscriptionId}/renew",
+      "method" : "POST",
+      "responseStatus" : 200,
+      "responseHeaders" : {
+        "Content-Type" : "application/json"
+      },
+      "responseBody" : "{\"id\":\"sub_1001\",\"userId\":\"user_2001\",\"offerId\":\"offer_101\",\"status\":\"ACTIVE\",\"startDate\":\"2024-01-01T00:00:00Z\",\"endDate\":\"2024-01-01T00:00:00Z\"}",
+      "delayMs" : 0,
+      "isActive" : true,
+      "requestBodySample" : null,
+      "validationMode" : "NONE",
+      "validationSchema" : null,
+      "validateMethod" : true,
+      "createdAt" : "2026-08-14T05:25:50.495Z",
+      "updatedAt" : "2026-08-14T05:25:50.495Z"
+    }, {
+      "id" : "070089d8-bafa-4d6c-94ae-16259a1426b0",
+      "mockId" : "29b22c88-4373-4f91-8932-8bd58924d246",
+      "path" : "/subscriptions/{subscriptionId}/resume",
+      "method" : "POST",
+      "responseStatus" : 200,
+      "responseHeaders" : {
+        "Content-Type" : "application/json"
+      },
+      "responseBody" : "{}",
+      "delayMs" : 0,
+      "isActive" : true,
+      "requestBodySample" : null,
+      "validationMode" : "NONE",
+      "validationSchema" : null,
+      "validateMethod" : true,
+      "createdAt" : "2026-08-14T05:25:50.509Z",
+      "updatedAt" : "2026-08-14T05:25:50.509Z"
+    } ]
+  } ]
+}
